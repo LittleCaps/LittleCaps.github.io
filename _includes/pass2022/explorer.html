@@ -1,0 +1,45 @@
+<style>
+.pass22 { --sea:#006c61; --rust:#a53e1d; color:#142f35; font:500 15px/1.5 system-ui,sans-serif; font-variant-numeric:tabular-nums; margin:1.75rem 0; background:#f4f7f5; border:1px solid #d5e3dc; border-radius:12px; padding:clamp(12px,3vw,24px); }
+.pass22 .label { font-size:12px; letter-spacing:.1em; color:#416260; font-weight:700; text-transform:uppercase; }
+.pass22 .range { display:flex; align-items:center; justify-content:space-between; gap:10px; font-size:18px; font-weight:650; }
+.pass22 input[type=range] { width:100%; margin:15px 0 20px; accent-color:var(--sea); cursor:pointer; }
+.pass22 .bar { display:grid; grid-template-columns:4.5em 1fr 4.2em; gap:8px; align-items:center; margin:13px 0; }
+.pass22 .track { background:#dce5e1; height:13px; border-radius:3px; position:relative; }
+.pass22 .track::after { content:''; position:absolute; top:-4px; bottom:-4px; left:var(--ref,50%); border-left:2px solid #142f35; }
+.pass22 .track i { display:block; height:100%; background:var(--sea); border-radius:3px; }
+.pass22 output { text-align:right; font-weight:700; }
+.pass22 .key { font-size:13px; color:#425e58; margin-top:14px; }
+.article-detail-body .p22table { display:table; width:100%; font-size:clamp(12px,2.3vw,15px); font-variant-numeric:tabular-nums; }
+.article-detail-body .p22table :is(td,th) { padding:.6em .35em; text-align:right; border-width:0 0 1px; }
+.article-detail-body .p22table :is(td,th):first-child { text-align:left; }
+@media(max-width:520px) { .article-detail-body .p22table :is(td,th) {padding:.6em .2em} }
+@media(max-width:355px) { .article-detail-body .p22table {font-size:11px;} }
+</style>
+<div class="pass22" id="prob-explorer">
+  <div class="range"><label for="raw22">Raw control probability</label><output id="raw-out" for="raw22">50%</output></div>
+  <input id="raw22" type="range" min="0" max="100" step="1" value="50">
+  <div class="label">Calibrated completion probability</div>
+  <div class="bar" data-a="2.326182" data-b="0.573034">Ground<span class="track"><i style="width:91.1%"></i></span><output for="raw22">91.1%</output></div>
+  <div class="bar" data-a="1.037375" data-b="0.743428">Low<span class="track"><i style="width:73.8%"></i></span><output for="raw22">73.8%</output></div>
+  <div class="bar" data-a="-0.026748" data-b="0.248609">High<span class="track"><i style="width:49.3%"></i></span><output for="raw22">49.3%</output></div>
+  <div class="key">Move the slider to compare heights. The dark mark shows the raw estimate.</div>
+</div>
+<script>
+(function(){
+  const panel=document.getElementById('prob-explorer'), input=panel.querySelector('input');
+  function render(){
+    const p=Number(input.value)/100;
+    panel.querySelector('#raw-out').textContent=input.value+'%';
+    panel.style.setProperty('--ref',input.value+'%');
+    for(const row of panel.querySelectorAll('.bar')){
+      const {a,b}=row.dataset;
+      const q=(p===0 || p===1) ? p : 1/(1+Math.exp(-Number(a)-Number(b)*Math.log(p/(1-p))));
+      const pct=(100*q).toFixed(1)+'%';
+      row.querySelector('i').style.width=pct;
+      row.querySelector('output').textContent=pct;
+    }
+  }
+  input.addEventListener('input',render);
+  render();
+})();
+</script>

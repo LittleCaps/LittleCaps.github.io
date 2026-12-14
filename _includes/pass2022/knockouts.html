@@ -1,0 +1,44 @@
+<style>
+#ko22 .row22 { display:grid; grid-template-columns:minmax(0,1fr) repeat(3,4.5em) 7em; align-items:center; gap:.4em; border-bottom:1px solid #dce5e1; padding:9px 0; text-align:right; }
+#ko22 .row22 span:first-child {text-align:left;}
+#ko22 .round22 { margin-top:18px; color:var(--sea); }
+#ko22 .bias22 { display:flex; align-items:center; justify-content:flex-end; gap:6px; }
+#ko22 .bias22 i { width:44px; height:10px; position:relative; background:#dfe8e4; border-radius:2px; }
+#ko22 .bias22 i::before { content:''; position:absolute; left:50%; width:1px; height:14px; top:-2px; background:#718680; }
+#ko22 .bias22 i::after { content:''; position:absolute; height:100%; left:var(--start); width:var(--size); background:currentColor; }
+#ko22 .bias22 b {min-width:3.3em; font-weight:650;}
+#ko22 .observed22 {font-weight:700;}
+@media(max-width:660px){
+  #ko22 {font-size:12px; padding:10px;}
+  #ko22 .row22 { grid-template-columns:minmax(0,1fr) repeat(3,3.6em) 3.4em; gap:.25em; }
+  #ko22 .bias22 i {display:none;}
+  #ko22 .row22.label {letter-spacing:0;font-size:10px;grid-template-columns:minmax(0,1fr) repeat(3,4.32em) 4.08em;}
+}
+@media(max-width:370px){
+  #ko22 .row22, #ko22 .row22.label {grid-template-columns:repeat(4,minmax(0,1fr));}
+  #ko22 .row22 span:first-child {grid-column:1/-1; font-weight:650;}
+  #ko22 .row22.label span:first-child {display:none;}
+  #ko22 .row22 span:nth-child(2) {text-align:left;}
+}
+</style>
+<div id="ko22" class="pass22" role="table" aria-label="2022 World Cup knockout match completion rates">
+  <div class="row22 label" role="row"><span role="columnheader">Fixture</span><span role="columnheader">Raw</span><span role="columnheader">Fitted</span><span role="columnheader">Actual</span><span role="columnheader">Gap (pp)</span></div>
+  {%- assign prev22 = '' -%}
+  {%- for m in site.data.pass2022 -%}
+    {%- if m.stage != 'Group Stage' -%}
+      {%- if m.stage != prev22 -%}
+        <div role="row" class="round22 label"><span role="rowheader" aria-colspan="5">{{ m.stage | replace: '3rd Place Final', 'Third place' }}</span></div>
+        {%- assign prev22 = m.stage -%}
+      {%- endif -%}
+      {%- assign diff22 = m.bias_pp | times: 1.0 -%}
+      {%- assign size22 = diff22 | abs | times: 10 -%}
+      <div role="row" class="row22">
+        <span role="rowheader">{{ m.home }} – {{ m.away | replace: 'United States', 'USA' }}</span>
+        <span role="cell">{{ m.raw | times: 100 | round: 1 }}%</span>
+        <span role="cell">{{ m.calibrated | times: 100 | round: 1 }}%</span>
+        <span role="cell" class="observed22">{{ m.observed | times: 100 | round: 1 }}%</span>
+        <span role="cell" class="bias22" style="--size:{{ size22 }}%;{% if diff22 < 0 %}--start:{{ 50 | minus: size22 }}%;color:var(--rust){% else %}--start:50%;color:var(--sea){% endif %}"><i aria-hidden="true"></i><b>{% if diff22 > 0 %}+{% endif %}{{ diff22 | round: 2 }}</b></span>
+      </div>
+    {%- endif -%}
+  {%- endfor -%}
+</div>
