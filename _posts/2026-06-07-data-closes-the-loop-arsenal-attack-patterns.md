@@ -49,21 +49,23 @@ pattern), a per-player focus grid (each role's linkages in isolation), and a
 role-execution grading pitch (how well each role actually performed its task,
 with the chain's bottleneck ringed in black).
 
+*Figure note. Select any chart for the full-size image. The three player grids carry a 2025–26 label. They illustrate the role links described here with synthetic weights and should not be read as measured 2024–25 passing counts.*
+
 ## Pattern A · Right-Side Overload (~55%)
 
-![Pattern A — role-link map](/assets/images/posts/arsenal-attack-patterns/rolemap_pattern_a.png)
+[![Pattern A — role-link map](/assets/images/posts/arsenal-attack-patterns/rolemap_pattern_a.png)](/assets/images/posts/arsenal-attack-patterns/rolemap_pattern_a.png)
 
 The primary pattern. The heavy links live on the right: Saliba's carry into
 White and Ødegaard, the Saka–Ødegaard–White triangle, then a cross or
 cut-back. The per-player grid shows how concentrated the structure is —
 Ødegaard and Saka's panels are dense, Martinelli's nearly empty.
 
-![Pattern A — per-player linkages](/assets/images/posts/arsenal-attack-patterns/focus_grid_pattern_a.png)
+[![Pattern A — per-player linkages](/assets/images/posts/arsenal-attack-patterns/focus_grid_pattern_a.png)](/assets/images/posts/arsenal-attack-patterns/focus_grid_pattern_a.png)
 
 Grading the execution role by role: Saliba A+, Rice A+, Saka A+, Ødegaard A.
 The build and progression phases are elite. Then the chain reaches the box.
 
-![Pattern A — role-execution grading](/assets/images/posts/arsenal-attack-patterns/grading_pattern_a.png)
+[![Pattern A — role-execution grading](/assets/images/posts/arsenal-attack-patterns/grading_pattern_a.png)](/assets/images/posts/arsenal-attack-patterns/grading_pattern_a.png)
 
 The bottleneck — the dark ring — sits on the centre forward. Havertz grades C:
 big-chance conversion poor. Every upstream role does its job; the last one
@@ -71,17 +73,17 @@ doesn't.
 
 ## Pattern B · Left Isolation / Underlap (~25%)
 
-![Pattern B — role-link map](/assets/images/posts/arsenal-attack-patterns/rolemap_pattern_b.png)
+[![Pattern B — role-link map](/assets/images/posts/arsenal-attack-patterns/rolemap_pattern_b.png)](/assets/images/posts/arsenal-attack-patterns/rolemap_pattern_b.png)
 
 The mirror-image idea: Martinelli held wide for the 1v1, Calafiori
 underlapping into the channel, a low cut-back arriving for Merino. The link
 weights show the Martinelli–Calafiori axis carrying the whole pattern.
 
-![Pattern B — per-player linkages](/assets/images/posts/arsenal-attack-patterns/focus_grid_pattern_b.png)
+[![Pattern B — per-player linkages](/assets/images/posts/arsenal-attack-patterns/focus_grid_pattern_b.png)](/assets/images/posts/arsenal-attack-patterns/focus_grid_pattern_b.png)
 
 This pattern has two breakers, and neither is in the build-up.
 
-![Pattern B — role-execution grading](/assets/images/posts/arsenal-attack-patterns/grading_pattern_b.png)
+[![Pattern B — role-execution grading](/assets/images/posts/arsenal-attack-patterns/grading_pattern_b.png)](/assets/images/posts/arsenal-attack-patterns/grading_pattern_b.png)
 
 Martinelli grades C (1v1 success and finishing down across 24–26), and
 Calafiori grades C (underlap dynamism limited). The back seven all grade A
@@ -90,17 +92,17 @@ the near-post pin, again grades C.
 
 ## Pattern C · Vertical Transition (~20%)
 
-![Pattern C — role-link map](/assets/images/posts/arsenal-attack-patterns/rolemap_pattern_c.png)
+[![Pattern C — role-link map](/assets/images/posts/arsenal-attack-patterns/rolemap_pattern_c.png)](/assets/images/posts/arsenal-attack-patterns/rolemap_pattern_c.png)
 
 The direct route: Raya or Rice plays the first vertical pass, Havertz drops
 to link, Saka and Martinelli run the channels, the 8s arrive late.
 
-![Pattern C — per-player linkages](/assets/images/posts/arsenal-attack-patterns/focus_grid_pattern_c.png)
+[![Pattern C — per-player linkages](/assets/images/posts/arsenal-attack-patterns/focus_grid_pattern_c.png)](/assets/images/posts/arsenal-attack-patterns/focus_grid_pattern_c.png)
 
 Raya B+, Rice A+ on the first pass, Saka A on depth runs. The hinge of the
 whole pattern is the dropping striker — and that is exactly where it breaks.
 
-![Pattern C — role-execution grading](/assets/images/posts/arsenal-attack-patterns/grading_pattern_c.png)
+[![Pattern C — role-execution grading](/assets/images/posts/arsenal-attack-patterns/grading_pattern_c.png)](/assets/images/posts/arsenal-attack-patterns/grading_pattern_c.png)
 
 Havertz, the designated link, grades C: link play and spin inconsistent. The
 launch pad is elite, the runners are ready, the connection point fumbles.
